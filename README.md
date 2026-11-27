@@ -1,97 +1,285 @@
-<!--
-  Novia | Profile README — Obsidian & Champagne edition
-  All visual assets are local. GitHub-native Markdown; no external widgets.
--->
+<!-- Novia | GitHub Profile | Precision with perspective -->
+<table width="100%">
+<tr>
+<td width="34%" align="center" valign="top">
 
-<p align="center">
-  <img src="./assets/novia-obsidian-hero.svg" alt="dr. Novia Dwi Anggraini — Physician and Sentra Principal Architect" width="100%" />
+<img src="https://avatars.githubusercontent.com/u/318743898?v=4" alt="dr. Novia Dwi Anggraini" width="150" /><br />
+<b>dr. Novia Dwi Anggraini</b><br />
+Physician · Sentra Principal Architect<br /><br />
+<img src="https://img.shields.io/badge/MEDICINE-B8A17F?style=flat-square" alt="Medicine" />
+<img src="https://img.shields.io/badge/ARCHITECTURE-8C7DA8?style=flat-square" alt="Architecture" />
+
+</td>
+<td width="66%" valign="top">
+
+<b>About Me</b>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3300&pause=1200&color=B8A17F&vCenter=true&width=650&height=38&lines=Precision+with+perspective.;Understand+deeply.+Design+with+intent.;Complexity+into+clarity." alt="Precision with perspective. Understand deeply. Design with intent." />
+
+<b>Sentra Principal Architect</b><br />
+At the intersection of medicine, systems architecture, and thoughtful technology.
+
+<p>
+<a href="https://github.com/drnovia" title="GitHub"><img src="https://cdn.simpleicons.org/github/8B949E" width="22" height="22" alt="GitHub" /></a>&nbsp;&nbsp;
+<a href="https://github.com/drnovia/Noviasite" title="NoviaSite"><img src="https://cdn.simpleicons.org/react/8B949E" width="22" height="22" alt="Portfolio source" /></a>&nbsp;&nbsp;
+<a href="#06--open-channel">Connect ↗</a>
 </p>
 
-<h1 align="center">dr. Novia Dwi Anggraini</h1>
-<p align="center"><strong>Physician &nbsp;·&nbsp; Sentra Principal Architect &nbsp;·&nbsp; Independent Explorer</strong></p>
-<p align="center"><em>At the intersection of medicine, architecture and thoughtful technology.</em></p>
+<sub><code>UNDERSTAND → SIMPLIFY → BUILD → VERIFY → REFINE</code></sub>
+
+</td>
+</tr>
+</table>
+
+## 01 / ORIGIN SIGNAL
+
+I am a physician, Sentra Principal Architect, and independent explorer. My interests converge around a simple question: how can complex ideas become clear, dependable systems that serve real people?
+
+My work brings together clinical perspective, product thinking, technical architecture, and practical judgment. I enjoy identifying meaningful relationships, questioning assumptions, and turning thoughtful decisions into useful structures.
+
 <p align="center">
-  <a href="https://github.com/noviaanggraini0511">GitHub</a> &nbsp; / &nbsp;
-  <a href="https://github.com/noviaanggraini0511/novsite">Portfolio source</a> &nbsp; / &nbsp;
-  <a href="#05--connect">Connect</a>
+<img src="https://img.shields.io/badge/PERSPECTIVE-MEDICINE-B8A17F?style=flat-square" alt="Medicine" />
+<img src="https://img.shields.io/badge/FOCUS-SYSTEMS%20ARCHITECTURE-8C7DA8?style=flat-square" alt="Systems architecture" />
+<img src="https://img.shields.io/badge/CRAFT-DIGITAL%20PRODUCTS-64748B?style=flat-square" alt="Digital products" />
 </p>
 
-<br />
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
 
-### 01 / Perspective
+<b><code>LAYER I · PERSPECTIVE</code></b>
 
-I am a physician and Sentra Principal Architect, drawn to the point where curiosity becomes understanding, and understanding becomes something useful.
+Clinical understanding, curiosity, and the context behind a real problem.
 
-My work brings together product thinking, technical architecture and practical judgment. I enjoy finding the underlying structure of complex problems, exploring unfamiliar ideas and turning thoughtful decisions into systems that are clear, dependable and worth building.
+<img src="https://img.shields.io/badge/clinical%20perspective-B8A17F?style=flat-square" alt="Clinical perspective" />
 
+</td>
+<td width="33%" valign="top">
+
+<b><code>LAYER II · STRUCTURE</code></b>
+
+System boundaries, coherent relationships, and explicit trade-offs.
+
+<img src="https://img.shields.io/badge/systems%20thinking-8C7DA8?style=flat-square" alt="Systems thinking" />
+
+</td>
+<td width="33%" valign="top">
+
+<b><code>LAYER III · EXPERIENCE</code></b>
+
+Product design, visual clarity, practical execution, and useful outcomes.
+
+<img src="https://img.shields.io/badge/digital%20craft-64748B?style=flat-square" alt="Digital craft" />
+
+</td>
+</tr>
+</table>
+
+## 02 / ARCHITECTURAL DOCTRINE
+
+> [!IMPORTANT]
 > Simplicity is the result of understanding, not a substitute for it.
 
-<br />
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### 02 / Architecture at Sentra
+<b><code>UNDERSTAND BEFORE BUILDING</code></b>
 
-I approach architecture as a discipline of deliberate choices: defining coherent boundaries, identifying meaningful relationships and making trade-offs visible. The objective is not more structure, but the right structure.
+Identify the real problem, the people affected, and the constraints that shape the solution.
 
-**Systems architecture** — Clear boundaries, coherent relationships and understandable decisions.
+</td>
+<td width="50%" valign="top">
 
-**Product thinking** — Translate complex requirements into focused, useful experiences.
+<b><code>RESPECT THE BOUNDARIES</code></b>
 
-**Technical judgment** — Balance simplicity, reliability and practical constraints.
+Make responsibilities, relationships, and assumptions explicit.
 
-**Evidence & verification** — Test assumptions against reality; refine what changes the outcome.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Design & craft** — Care for the details that make systems easier to understand and use.
+<b><code>CHOOSE THE SMALLEST SOUND PATH</code></b>
 
-<p align="center">
-  <img src="./assets/novia-architecture-flow.svg" alt="Architecture process: understand, simplify, build, verify, refine" width="100%" />
-</p>
+Prefer necessary structure over unnecessary machinery.
 
-### 03 / Selected work
+</td>
+<td width="50%" valign="top">
 
-A selection of portfolio projects exploring the relationship between visual judgment, systems thinking and purposeful execution.
+<b><code>VERIFY IN REALITY</code></b>
 
-**FORMA** · *Brand & digital / 2026*  
-A restrained identity for a design-led workspace.
+Test decisions against practical evidence, not only against a diagram.
 
-**NOMA** · *Web & strategy / 2025*  
-A clearer path through a complex service.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**ARC** · *Product & UI / 2025*  
-A focused product system for fast-moving teams.
+<b><code>DESIGN WITH INTENTION</code></b>
 
-**FIELD NOTES** · *Editorial & web / 2024*  
-An editorial experience built around discovery.
+Treat visual clarity and functional clarity as complementary parts of a system.
 
-[Explore the portfolio source](https://github.com/noviaanggraini0511/novsite)
+</td>
+<td width="50%" valign="top">
 
-<br />
+<b><code>REFINE WHAT MATTERS</code></b>
 
-### 04 / Design principles
+Set a stopping point for exploration, deliver, learn, and improve.
 
-- **Understand before building.** Start with the real problem and identify the signal beneath the noise.
-- **Make the structure legible.** Respect boundaries, relationships and the people who use the system.
-- **Choose the smallest sound solution.** Prefer useful structure to unnecessary machinery.
-- **Verify in reality.** Make assumptions explicit and test them beyond the diagram.
-- **Refine with intention.** Define what done means; focus on the details that change the result.
+</td>
+</tr>
+</table>
 
-<details>
-<summary><strong>Working style & continuous learning</strong></summary>
-<br />
+## 03 / SELECTED WORK
 
-I work best with a clear objective and room for independent judgment. I learn through experimentation, comparison and direct contact with unfamiliar concepts. I value honest feedback, clear reasoning and evidence that makes decisions easier to trust.
+<sub><code>PORTFOLIO INDEX · 04 SELECTED PROJECTS</code></sub>
 
-An ongoing discipline is balancing depth with momentum: setting a stopping point for exploration, choosing with sufficient evidence, and learning from what happens after a solution is delivered.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<b><code>01 · FORMA</code></b><br />
+<b>Brand &amp; Digital</b>
+
+A quieter identity for a design-led workspace.
+
+<img src="https://img.shields.io/badge/2026-BRAND%20%26%20DIGITAL-B8A17F?style=flat-square" alt="2026 brand and digital" />
+
+</td>
+<td width="50%" valign="top">
+
+<b><code>02 · NOMA</code></b><br />
+<b>Web &amp; Strategy</b>
+
+Turning a complex service into a simple path forward.
+
+<img src="https://img.shields.io/badge/2025-WEB%20%26%20STRATEGY-8C7DA8?style=flat-square" alt="2025 web and strategy" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<b><code>03 · ARC</code></b><br />
+<b>Product &amp; UI</b>
+
+A focused product system for teams moving fast.
+
+<img src="https://img.shields.io/badge/2025-PRODUCT%20%26%20UI-64748B?style=flat-square" alt="2025 product and UI" />
+
+</td>
+<td width="50%" valign="top">
+
+<b><code>04 · FIELD NOTES</code></b><br />
+<b>Editorial &amp; Web</b>
+
+An editorial platform built around curiosity.
+
+<img src="https://img.shields.io/badge/2024-EDITORIAL%20%26%20WEB-A58F82?style=flat-square" alt="2024 editorial and web" />
+
+</td>
+</tr>
+</table>
+
+<a href="https://github.com/drnovia/Noviasite"><b>↗ Explore NoviaSite · Portfolio source</b></a>
+
+## 04 / SYSTEMS THINKING
+
+<details open>
+<summary><b><code>DECISION TOPOLOGY // ARCHITECTURAL WORKFLOW</code></b></summary>
+
+```mermaid
+%%{init: {"flowchart": {"htmlLabels": false, "padding": 16}, "themeVariables": {"fontFamily": "monospace", "fontSize": "12px"}}}%%
+flowchart TB
+  P["PROBLEM / CONTEXT"] --> U["UNDERSTAND"]
+  U --> S["SIMPLIFY / DEFINE BOUNDARIES"]
+  S --> B["BUILD / EXPERIMENT"]
+  B --> V["VERIFY"]
+  V -->|evidence| R["REFINE"]
+  V -. unresolved .-> U
+  R --> O["USEFUL OUTCOME"]
+  classDef gold fill:#161B22,stroke:#B8A17F,color:#ffffff,stroke-width:2px;
+  classDef lilac fill:#161B22,stroke:#8C7DA8,color:#ffffff,stroke-width:2px;
+  classDef slate fill:#161B22,stroke:#64748B,color:#ffffff,stroke-width:1.5px;
+  class P,O gold;
+  class U,S,R lilac;
+  class B,V slate;
+```
 
 </details>
 
-<br />
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### 05 / Connect
+<b><code>ARCHITECTURE AT SENTRA</code></b>
 
-Thoughtful work, curious minds and well-considered design are always worth exploring.
+Product thinking, coherent systems, clear technical boundaries, and practical judgment.
 
-[GitHub](https://github.com/noviaanggraini0511) &nbsp; / &nbsp; [Portfolio source](https://github.com/noviaanggraini0511/novsite)
+</td>
+<td width="50%" valign="top">
+
+<b><code>CONTINUOUS LEARNING</code></b>
+
+Experiment, compare alternatives, seek evidence, and balance depth with delivery.
+
+</td>
+</tr>
+</table>
+
+## 05 / INSTRUMENTATION
+
+<sub><code>VERIFIED TECHNOLOGY SURFACE · NOVIASITE</code></sub>
 
 <p align="center">
-  <img src="./assets/novia-obsidian-footer.svg" alt="Understand deeply. Simplify carefully. Build what matters." width="100%" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css&perline=6" alt="React, Vite, Tailwind CSS, JavaScript, HTML and CSS" />
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/01-FRONTEND-8C7DA8?style=flat-square" alt="Frontend" /><br />
+<b><code>REACT 19 · VITE 5</code></b><br />
+<sub>Component-based portfolio architecture and lightweight build tooling.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-DESIGN%20%26%20MOTION-B8A17F?style=flat-square" alt="Design and motion" /><br />
+<b><code>TAILWIND CSS · GSAP</code></b><br />
+<sub>Utility-based styling, animated introductions, and scroll-triggered reveals.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03-LANGUAGES-64748B?style=flat-square" alt="Languages" /><br />
+<b><code>JAVASCRIPT · JSX · HTML · CSS</code></b><br />
+<sub>Building blocks of the portfolio's interface and interaction.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/04-PROJECT%20STRUCTURE-A58F82?style=flat-square" alt="Project structure" /><br />
+<b><code>COMPONENTS · DOCUMENTATION</code></b><br />
+<sub>Section-based composition, npm build scripts, and documented folder structure.</sub>
+
+</td>
+</tr>
+</table>
+
+## 06 / OPEN CHANNEL
+
+<p align="center">
+<a href="https://github.com/drnovia"><img src="https://img.shields.io/badge/GitHub-drnovia-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/drnovia/Noviasite"><img src="https://img.shields.io/badge/Portfolio-NoviaSite-8C7DA8?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="NoviaSite" /></a>
+</p>
+
+<p align="center">
+<b>dr. Novia Dwi Anggraini</b><br />
+Physician · Sentra Principal Architect · Independent Explorer<br />
+<sub><code>// understand deeply. simplify carefully. build what matters.</code></sub>
 </p>
